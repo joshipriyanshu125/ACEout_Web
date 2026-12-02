@@ -104,3 +104,18 @@ self-register in the app with a class code.
 - `/api/student` — `dashboard`, `labs`, `labs/:labId/complete`, `live/join`, `live/:id`, `live/:id/answer`
 
 Route files in `apps/backend/src/routes/` are the reference for request/response shapes.
+
+
+## 🌐 Live Deployment
+
+ACEout is deployed and accessible online.
+
+| Platform | Live URL |
+|---|---|
+| 📱 Student App | [Launch ACEout App](https://aceoutapi.adishji.info/) |
+| 💻 Web Admin Panel | [Open Admin Panel](https://aceoutapi.adishji.info/admin/) |
+| ⚙️ Backend API | [Backend Server](https://aceoutapi.adishji.info/) |
+
+**Live Application:** https://aceoutapi.adishji.info/
+
+**Admin Dashboard:** https://aceoutapi.adishji.info/admin/
